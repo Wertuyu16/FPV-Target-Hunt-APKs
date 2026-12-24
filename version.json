@@ -1,8 +1,8 @@
 {
- "code": 6,
- "name": "2.5",
- "apk": "https://raw.githubusercontent.com/Wertuyu16/FPV-Target-Hunt-APKs/main/apk/FPV-Target-Hunt-2.5.apk",
- "sha256": "c13e0d3bede7d27f20bc685b728349dfc586224629027f9710208d982e65c053",
- "size": 50211101,
- "notes": "Soldados y civiles nuevos, antiaéreo con artillero y voces en ruso"
+ "code": 7,
+ "name": "2.6",
+ "apk": "https://raw.githubusercontent.com/Wertuyu16/FPV-Target-Hunt-APKs/main/apk/FPV-Target-Hunt-2.6.apk",
+ "sha256": "8413640136b041bf0b157fd405e98bcc4a38c95f224277c4bc2e6672cdab505f",
+ "size": 50437476,
+ "notes": "Jefe Ghost of Kiev, misiones dentro de edificios, Tin nuevo de interior, modos Sport y Precisión, grúas y obras, trincheras en el bosque, calles con mallas y cazas sobre la ciudad."
 }

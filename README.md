@@ -4,7 +4,7 @@ Juego arcade de ficción. Lugares y ejércitos son inventados.
 
 Voces de los soldados generadas con IA (Supertonic 3, Supertone Inc.).
 
-**[Descargar la versión 2.5](https://github.com/Wertuyu16/FPV-Target-Hunt-APKs/raw/main/apk/FPV-Target-Hunt-2.5.apk)**
+**[Descargar la versión 2.6](https://github.com/Wertuyu16/FPV-Target-Hunt-APKs/raw/main/apk/FPV-Target-Hunt-2.6.apk)**
 
 1. Descarga el APK y ábrelo.
 2. Permite instalar apps de origen desconocido si Android lo pide.
