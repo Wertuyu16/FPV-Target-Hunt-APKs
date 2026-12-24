@@ -1,8 +1,8 @@
 {
- "code": 5,
- "name": "2.4",
- "apk": "https://raw.githubusercontent.com/Wertuyu16/FPV-Target-Hunt-APKs/main/apk/FPV-Target-Hunt-2.4.apk",
- "sha256": "0cb333d6ab622195a643435ebed13212aed058e2d0430c97d2427f35e4d096c0",
- "size": 47965723,
- "notes": "Personajes nuevos y tres niveles de huida"
+ "code": 6,
+ "name": "2.5",
+ "apk": "https://raw.githubusercontent.com/Wertuyu16/FPV-Target-Hunt-APKs/main/apk/FPV-Target-Hunt-2.5.apk",
+ "sha256": "c13e0d3bede7d27f20bc685b728349dfc586224629027f9710208d982e65c053",
+ "size": 50211101,
+ "notes": "Soldados y civiles nuevos, antiaéreo con artillero y voces en ruso"
 }
