@@ -2,7 +2,7 @@
 
 Juego arcade de ficción. Lugares, ejércitos y voces son inventados.
 
-**[Descargar la versión 2.3](https://github.com/Wertuyu16/FPV-Target-Hunt-APKs/raw/main/apk/FPV-Target-Hunt-2.3.apk)**
+**[Descargar la versión 2.4](https://github.com/Wertuyu16/FPV-Target-Hunt-APKs/raw/main/apk/FPV-Target-Hunt-2.4.apk)**
 
 1. Descarga el APK y ábrelo.
 2. Permite instalar apps de origen desconocido si Android lo pide.
