@@ -1,8 +1,8 @@
 {
- "code": 8,
- "name": "2.7",
- "apk": "https://raw.githubusercontent.com/Wertuyu16/FPV-Target-Hunt-APKs/main/apk/FPV-Target-Hunt-2.7.apk",
- "sha256": "e698600cfc16141f7b09891caadd5f143f69bf623ffc64f911805f57b1c9abe9",
- "size": 66788280,
- "notes": "Menús nuevos, campamento nuevo, furgón para moverte y lanzar el dron donde quieras, recogida del dron, radio con emisoras, trenes por vagones, ciudades menos cuadradas con más vegetación, batería más corta y menos consumo en el móvil."
+ "code": 9,
+ "name": "2.8",
+ "apk": "https://raw.githubusercontent.com/Wertuyu16/FPV-Target-Hunt-APKs/main/apk/FPV-Target-Hunt-2.8.apk",
+ "sha256": "e00e17c65d3f385b1e5b264191438524c20ad52537534083d652883d43f06559",
+ "size": 67981391,
+ "notes": "Campamento nuevo en un claro del bosque, con cuatro versiones, trincheras, mallas que cuelgan y tiendas de lona."
 }
