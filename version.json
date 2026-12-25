@@ -1,8 +1,8 @@
 {
- "code": 9,
- "name": "2.8",
- "apk": "https://raw.githubusercontent.com/Wertuyu16/FPV-Target-Hunt-APKs/main/apk/FPV-Target-Hunt-2.8.apk",
- "sha256": "e00e17c65d3f385b1e5b264191438524c20ad52537534083d652883d43f06559",
- "size": 67981391,
- "notes": "Campamento nuevo en un claro del bosque, con cuatro versiones, trincheras, mallas que cuelgan y tiendas de lona."
+ "code": 10,
+ "name": "2.8.1",
+ "apk": "https://raw.githubusercontent.com/Wertuyu16/FPV-Target-Hunt-APKs/main/apk/FPV-Target-Hunt-2.8.1.apk",
+ "sha256": "7b770395602de62931b519fa748f40761364c3c655399f3f8b1fd906f4dd003a",
+ "size": 68067598,
+ "notes": "Sin petardeo al volar, choques con física, gente por las aceras, bordes de ciudad nuevos y música del menú más alta."
 }
