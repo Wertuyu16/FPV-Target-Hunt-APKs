@@ -1,8 +1,8 @@
 {
- "code": 7,
- "name": "2.6",
- "apk": "https://raw.githubusercontent.com/Wertuyu16/FPV-Target-Hunt-APKs/main/apk/FPV-Target-Hunt-2.6.apk",
- "sha256": "8413640136b041bf0b157fd405e98bcc4a38c95f224277c4bc2e6672cdab505f",
- "size": 50437476,
- "notes": "Jefe Ghost of Kiev, misiones dentro de edificios, Tin nuevo de interior, modos Sport y Precisión, grúas y obras, trincheras en el bosque, calles con mallas y cazas sobre la ciudad."
+ "code": 8,
+ "name": "2.7",
+ "apk": "https://raw.githubusercontent.com/Wertuyu16/FPV-Target-Hunt-APKs/main/apk/FPV-Target-Hunt-2.7.apk",
+ "sha256": "e698600cfc16141f7b09891caadd5f143f69bf623ffc64f911805f57b1c9abe9",
+ "size": 66788280,
+ "notes": "Menús nuevos, campamento nuevo, furgón para moverte y lanzar el dron donde quieras, recogida del dron, radio con emisoras, trenes por vagones, ciudades menos cuadradas con más vegetación, batería más corta y menos consumo en el móvil."
 }
