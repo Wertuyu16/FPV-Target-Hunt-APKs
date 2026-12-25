@@ -6,7 +6,7 @@ Voces de los soldados generadas con IA (Supertonic 3, Supertone Inc.).
 
 Música del menú: [«Mist City»](https://opengameart.org/content/mist-city), de Section7, con licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), adaptada para que suene en bucle.
 
-**[Descargar la versión 2.9.1](https://github.com/Wertuyu16/FPV-Target-Hunt-APKs/raw/main/apk/FPV-Target-Hunt-2.9.1.apk)**
+**[Descargar la versión 2.9.2](https://github.com/Wertuyu16/FPV-Target-Hunt-APKs/raw/main/apk/FPV-Target-Hunt-2.9.2.apk)**
 
 1. Descarga el APK y ábrelo.
 2. Permite instalar apps de origen desconocido si Android lo pide.

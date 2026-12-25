@@ -1,8 +1,8 @@
 {
- "code": 12,
- "name": "2.9.1",
- "apk": "https://raw.githubusercontent.com/Wertuyu16/FPV-Target-Hunt-APKs/main/apk/FPV-Target-Hunt-2.9.1.apk",
- "sha256": "884418c19fcfc756fcfa81cd5fe1dc176aeb99bb9e0ad86e7fb6f206f4243126",
- "size": 68167332,
- "notes": "A pie solo se pueden completar las tres primeras misiones; las demás son para el dron. Ahora llevas cargadores contados, que se reponen en el campamento."
+ "code": 13,
+ "name": "2.9.2",
+ "apk": "https://raw.githubusercontent.com/Wertuyu16/FPV-Target-Hunt-APKs/main/apk/FPV-Target-Hunt-2.9.2.apk",
+ "sha256": "9bcde048ff4c1a5ea10c22cfff8d9f81ad5c4b50976f239a1e6171a9ed7262c2",
+ "size": 68265636,
+ "notes": "Arreglo del sonido: más margen para que no petardee mientras juegas, y motores de coches y furgón rehechos."
 }
