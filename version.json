@@ -1,8 +1,8 @@
 {
- "code": 11,
- "name": "2.9",
- "apk": "https://raw.githubusercontent.com/Wertuyu16/FPV-Target-Hunt-APKs/main/apk/FPV-Target-Hunt-2.9.apk",
- "sha256": "e97d761d0206a6e4f46e9c777aa6ce8b22c68bf1b8dd2c5113faacf43b4bb120",
+ "code": 12,
+ "name": "2.9.1",
+ "apk": "https://raw.githubusercontent.com/Wertuyu16/FPV-Target-Hunt-APKs/main/apk/FPV-Target-Hunt-2.9.1.apk",
+ "sha256": "884418c19fcfc756fcfa81cd5fe1dc176aeb99bb9e0ad86e7fb6f206f4243126",
  "size": 68167332,
- "notes": "Nueva mecánica de persecución: si atropellas a alguien y te ven, vienen la policía y los militares. Baja del furgón, escóndete en los edificios y defiéndete con siete armas a pie."
+ "notes": "A pie solo se pueden completar las tres primeras misiones; las demás son para el dron. Ahora llevas cargadores contados, que se reponen en el campamento."
 }
