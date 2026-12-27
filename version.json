@@ -1,8 +1,8 @@
 {
- "code": 15,
- "name": "3.1",
- "apk": "https://raw.githubusercontent.com/Wertuyu16/FPV-Target-Hunt-APKs/main/apk/FPV-Target-Hunt-3.1.apk",
- "sha256": "6694449c2d3985ee22334af249d91d73877c2974e36bffce2ed7bc5a27ca0df0",
- "size": 91748986,
- "notes": "Farolas, postes, carteles, vallas y demás se pueden derribar. Calles y cruces corregidos. Radio más alta y ambiente más bajo, con control propio. Los blindados ya disparan al furgón."
+ "code": 16,
+ "name": "3.2",
+ "apk": "https://raw.githubusercontent.com/Wertuyu16/FPV-Target-Hunt-APKs/main/apk/FPV-Target-Hunt-3.2.apk",
+ "sha256": "7aef11f68b7b86d6ffb19e8e3c1b9492246c39cd0b715115472007d9cd96c438",
+ "size": 93998147,
+ "notes": "Versión 3.2: pizarra de planes, moto, coche blindado y furgoneta con mejoras, dinero, persecuciones, alcantarillado bajo la ciudad, bases con pista y barracón, y explosiones que dejan socavón."
 }
