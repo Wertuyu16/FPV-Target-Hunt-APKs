@@ -1,6 +1,6 @@
 {
- "code": 42,
- "name": "3.13",
- "sha256": "6640d41c75ae8016a09e40437987d06abb72a30028d926e27f3297ce70afe3e9",
- "notes": "La bola de la torre de televisión ya es redonda y las luces rojas de torres, antenas y grúas parpadean de noche."
+ "code": 43,
+ "name": "3.13.1",
+ "sha256": "764f4198ab4b1b8c52390fe36bc777b0356e7bfc2a98bbf315f6272ddfe70f7a",
+ "notes": "Cada tipo de vehículo suena a lo suyo, con motores grabados de verdad que suben de vueltas y cambian de marcha. Los tanques y el BMP llevan además sonido de orugas, y el tren hace el traqueteo de las ruedas en la vía. También son nuevos los cazas, el helicóptero y el tranvía."
 }
