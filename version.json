@@ -1,6 +1,6 @@
 {
- "code": 44,
- "name": "3.13.2",
- "sha256": "7199e6067b5f7446d7fc3ca5af98de87a9f83e6715a2ad57043e7abe69306193",
- "notes": "Helicóptero nuevo con soldados que bajan por cuerdas, drones que matan de lleno, el todoterreno suena a Land Rover y el tren, al golpeteo de los raíles."
+ "code": 45,
+ "name": "3.13.3",
+ "sha256": "c403597268ad600ec860918fdeba32f7343662e21b9a68a5abf234fd40262450",
+ "notes": "Conducción nueva: los vehículos tienen inercia, se inclinan y derrapan con Espacio, con humo, marcas y chirrido. Los blindados ya no avanzan de lado."
 }
