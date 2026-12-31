@@ -1,6 +1,6 @@
 {
- "code": 56,
- "name": "3.16.3",
- "sha256": "ff40017f4d2bd9c1608ea575d2223adda7cba5aba4152abdeab16290da575dd6",
- "notes": "Prueba de rendimiento en Ajustes, Imagen: dice los FPS, si frena la tarjeta o el procesador y qué gasta cada cosa."
+ "code": 57,
+ "name": "3.16.4",
+ "sha256": "9451b5a3e662137589d52a79efb674d18e5f3cf4e80b31c7c6b35c148b3ccde3",
+ "notes": "Cinemática arreglada en los puentes: el convoy cruza entero y se desvía ya en tierra, y la cámara no atraviesa vehículos. La base ya no tiene hierba en el cielo."
 }
