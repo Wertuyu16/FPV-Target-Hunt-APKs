@@ -1,6 +1,6 @@
 {
- "code": 53,
- "name": "3.16",
- "sha256": "b509c99e52d21f9b07a40adf768f5e704174ebcada9d129c6e193a3c5860af6e",
- "notes": "Animaciones nuevas y más realistas: caminar, correr, el tropiezo del novato y el salto del profesional."
+ "code": 54,
+ "name": "3.16.1",
+ "sha256": "09075a5e4a6f7991794070ee0e8baeaa99793df41ebd5d82b240f182246f4e8e",
+ "notes": "Las ruedas traseras giran en la cinemática, llegada al campamento sin tirones y el misil sale siempre por delante del dron."
 }
