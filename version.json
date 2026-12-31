@@ -1,6 +1,6 @@
 {
- "code": 59,
- "name": "3.17",
- "sha256": "f56e1eef16a380f207c24ccad314cd72bd6b40e42c201844faed366e8395cf88",
- "notes": "Tuberías rojas de calefacción por las ciudades de los tres mapas: saltan las calles en arco, son sólidas y las acompañan paseos sin tráfico."
+ "code": 60,
+ "name": "3.18",
+ "sha256": "ca3168448350284d5f5a26035f20d8928ac8215465fd9a8dbb0bd0ed76f92964",
+ "notes": "La E sirve para subir y bajar de los vehículos, y la F monta el dron. Puedes tirarte en marcha y rodar por el suelo. Al sacar a un conductor, cae directo al suelo."
 }
