@@ -1,6 +1,6 @@
 {
- "code": 55,
- "name": "3.16.2",
- "sha256": "af6ba6e9a52bd549a38f3f78707088fb4ff095d96f93df849fb17da7caf16326",
- "notes": "Las planchas de mejora de la furgoneta y del coche blindado ya no atraviesan las ruedas."
+ "code": 56,
+ "name": "3.16.3",
+ "sha256": "ff40017f4d2bd9c1608ea575d2223adda7cba5aba4152abdeab16290da575dd6",
+ "notes": "Prueba de rendimiento en Ajustes, Imagen: dice los FPS, si frena la tarjeta o el procesador y qué gasta cada cosa."
 }
