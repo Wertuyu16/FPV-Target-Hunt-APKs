@@ -1,0 +1,35 @@
+# Al subirse una versión (version.json), monta el zip de Windows con los trozos de esta rama y lo publica como la última Release.
+# Enlace fijo: releases/latest/download/FPV-Target-Hunt-Windows.zip
+name: Publicar descarga de Windows
+on:
+  push:
+    branches: [windows]
+    paths: [version.json, .github/workflows/release.yml]
+permissions:
+  contents: write
+concurrency:
+  group: release-windows
+  cancel-in-progress: false
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Montar el zip y comprobar las huellas
+        run: python3 .github/montar.py "$RUNNER_TEMP/juego" "$RUNNER_TEMP/FPV-Target-Hunt-Windows.zip" "$RUNNER_TEMP/notas.md" >> "$GITHUB_ENV"
+      - name: Publicar la Release
+        run: |
+          set -euo pipefail
+          tag="windows-$VERSION"
+          draft=$(gh release view "$tag" --json isDraft --jq .isDraft 2>/dev/null || echo no)
+          if [ "$draft" = false ]; then echo "$tag ya está publicada"; exit 0; fi
+          if [ "$draft" = true ]; then gh release delete "$tag" --yes; fi  # resto de un intento a medias
+          # en borrador hasta que el zip está subido, para que el enlace nunca falle
+          gh release create "$tag" "$RUNNER_TEMP/FPV-Target-Hunt-Windows.zip" --draft --target "$GITHUB_SHA" --title "FPV Target Hunt $VERSION (Windows)" --notes-file "$RUNNER_TEMP/notas.md"
+          gh release edit "$tag" --draft=false --latest
