@@ -1,6 +1,6 @@
 {
- "code": 49,
- "name": "3.15.1",
- "sha256": "28d793d04c26a564b1a8731745abeddcf630ddc1ddfbcc4f79a3a0245bffd8a6",
- "notes": "Animación nueva para sacar el arma, apuntar y bajarla yendo de pasajero, y manos en el volante que lo giran al conducir."
+ "code": 50,
+ "name": "3.15.2",
+ "sha256": "7a40d03a81d4cb6f7c31f15988d0e840be580cc8636ff9b2d934cecff1ca4e84",
+ "notes": "Al asomarse la cintura ya no se retuerce ni el cuerpo atraviesa la puerta, y las manos agarran de verdad el volante."
 }
