@@ -1,6 +1,6 @@
 {
- "code": 54,
- "name": "3.16.1",
- "sha256": "09075a5e4a6f7991794070ee0e8baeaa99793df41ebd5d82b240f182246f4e8e",
- "notes": "Las ruedas traseras giran en la cinemática, llegada al campamento sin tirones y el misil sale siempre por delante del dron."
+ "code": 55,
+ "name": "3.16.2",
+ "sha256": "af6ba6e9a52bd549a38f3f78707088fb4ff095d96f93df849fb17da7caf16326",
+ "notes": "Las planchas de mejora de la furgoneta y del coche blindado ya no atraviesan las ruedas."
 }
