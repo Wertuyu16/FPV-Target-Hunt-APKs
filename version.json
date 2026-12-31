@@ -1,6 +1,6 @@
 {
- "code": 51,
- "name": "3.15.3",
- "sha256": "89abd8b2182b048a15d698bf5985fab21619fb98576e6d5f9c13ca0c608ab575",
- "notes": "El pasajero se asoma con medio cuerpo por la ventanilla y se inclina hacia donde apunta."
+ "code": 52,
+ "name": "3.15.4",
+ "sha256": "ae79f73dcc53e1d3b2e070feb753efa3b619d56f940d9b0f91df620edfbf3227",
+ "notes": "Al volver al asiento, el pasajero mete el cuerpo antes de girarse. Las antenas ya no atraviesan el techo."
 }
