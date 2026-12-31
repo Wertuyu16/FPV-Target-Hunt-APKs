@@ -1,6 +1,6 @@
 {
- "code": 60,
- "name": "3.18",
- "sha256": "ca3168448350284d5f5a26035f20d8928ac8215465fd9a8dbb0bd0ed76f92964",
- "notes": "La E sirve para subir y bajar de los vehículos, y la F monta el dron. Puedes tirarte en marcha y rodar por el suelo. Al sacar a un conductor, cae directo al suelo."
+ "code": 61,
+ "name": "3.19",
+ "sha256": "e8f08180f9fe4397e570354ea1340608d7d621567ecca5981c6c55637929c7c6",
+ "notes": "Calidad Mínima para PC muy justos, hierba más ligera y prueba de rendimiento más completa."
 }
