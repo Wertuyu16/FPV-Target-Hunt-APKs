@@ -1,6 +1,6 @@
 {
- "code": 46,
- "name": "3.13.4",
- "sha256": "1f3817ce3d357f2549bfd89134e54dfa4299659cf38a2a41d94d858016cebdb6",
- "notes": "Sube, baja y roba cualquier vehículo por el lado que tengas más cerca, sin atravesar la rueda y con cambio de asiento. El mundo ya no se para mientras subes: te siguen disparando y el tráfico rodea tu vehículo. También puedes robar autobuses, trolebuses y camiones. Helicóptero rehecho como un Mi-8 de verdad: morro macizo, parabrisas de tres paneles, camuflaje, estrella roja y número 27."
+ "code": 47,
+ "name": "3.14",
+ "sha256": "ff90fe1f185acc31b67655475a6ad6857394fabd9cae0a9e69feff7dae2cf40f",
+ "notes": "Primera prueba del cooperativo de dos jugadores: modo libre en el mapa que elijas, por internet o en la misma red. Os veis andar, conducir y volar el dron, con el mismo tráfico y un objetivo común. En el menú, pulsa «Cooperativo», crea la partida y pasa el código a tu amigo. Los dos necesitáis la 3.14."
 }
