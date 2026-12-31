@@ -1,6 +1,6 @@
 {
- "code": 52,
- "name": "3.15.4",
- "sha256": "ae79f73dcc53e1d3b2e070feb753efa3b619d56f940d9b0f91df620edfbf3227",
- "notes": "Al volver al asiento, el pasajero mete el cuerpo antes de girarse. Las antenas ya no atraviesan el techo."
+ "code": 53,
+ "name": "3.16",
+ "sha256": "b509c99e52d21f9b07a40adf768f5e704174ebcada9d129c6e193a3c5860af6e",
+ "notes": "Animaciones nuevas y más realistas: caminar, correr, el tropiezo del novato y el salto del profesional."
 }
