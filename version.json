@@ -1,6 +1,6 @@
 {
- "code": 47,
- "name": "3.14",
- "sha256": "ff90fe1f185acc31b67655475a6ad6857394fabd9cae0a9e69feff7dae2cf40f",
- "notes": "Primera prueba del cooperativo de dos jugadores: modo libre en el mapa que elijas, por internet o en la misma red. Os veis andar, conducir y volar el dron, con el mismo tráfico y un objetivo común. En el menú, pulsa «Cooperativo», crea la partida y pasa el código a tu amigo. Los dos necesitáis la 3.14."
+ "code": 48,
+ "name": "3.15",
+ "sha256": "4b02af78625fc5d6d329055c24de55fa07e4e9bc0d2439fa8e84e53ad9e79d84",
+ "notes": "Cooperativo: subid juntos al mismo vehículo. Hasta 4 plazas en la furgoneta, el pasajero dispara asomado a la ventanilla o por el portón de atrás, vista en primera persona al conducir (V) y helipuerto de la base sólido."
 }
