@@ -1,6 +1,6 @@
 {
- "code": 57,
- "name": "3.16.4",
- "sha256": "9451b5a3e662137589d52a79efb674d18e5f3cf4e80b31c7c6b35c148b3ccde3",
- "notes": "Cinemática arreglada en los puentes: el convoy cruza entero y se desvía ya en tierra, y la cámara no atraviesa vehículos. La base ya no tiene hierba en el cielo."
+ "code": 58,
+ "name": "3.16.5",
+ "sha256": "d74f9fe8b07d75d31f40a334cfd0af85885f2edb5d82748ee829d4d9104f9f1b",
+ "notes": "El juego pesa menos con el mismo aspecto: humo y explosiones, gente, coches, fachadas y sombras."
 }
