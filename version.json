@@ -1,6 +1,6 @@
 {
- "code": 48,
- "name": "3.15",
- "sha256": "4b02af78625fc5d6d329055c24de55fa07e4e9bc0d2439fa8e84e53ad9e79d84",
- "notes": "Cooperativo: subid juntos al mismo vehículo. Hasta 4 plazas en la furgoneta, el pasajero dispara asomado a la ventanilla o por el portón de atrás, vista en primera persona al conducir (V) y helipuerto de la base sólido."
+ "code": 49,
+ "name": "3.15.1",
+ "sha256": "28d793d04c26a564b1a8731745abeddcf630ddc1ddfbcc4f79a3a0245bffd8a6",
+ "notes": "Animación nueva para sacar el arma, apuntar y bajarla yendo de pasajero, y manos en el volante que lo giran al conducir."
 }
