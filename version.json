@@ -1,6 +1,6 @@
 {
- "code": 64,
- "name": "3.22",
- "sha256": "82a969185f28f3b4edd326d3b74150bf6223db1cd2a7807a7dcc1d607ae0288c",
- "notes": "Los vehículos ya no se atraviesan: se ceden el paso en los cruces, esperan detrás de un coche parado y, si no frenan a tiempo, chocan. Si te golpean mientras subes o bajas, sales rodando."
+ "code": 65,
+ "name": "3.23",
+ "sha256": "96eb6994a7f986a3e403f10541d40dab881f1373b3cca25a1bb235bd45c956ac",
+ "notes": "Las faldas y los abrigos ya no muestran líneas raras ni los atraviesan las piernas, y los soldados del helicóptero bajan agarrados a la cuerda, con los pies cruzados, y acaban con un salto."
 }
