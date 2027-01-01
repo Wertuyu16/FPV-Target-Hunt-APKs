@@ -1,6 +1,6 @@
 {
- "code": 63,
- "name": "3.21",
- "sha256": "b608c213b07ce34845c216b9d83aafd56b2ddfcaee39b19be5db740e2e1abbfc",
- "notes": "Dispara a quien va dentro de los vehículos: la bala atraviesa la ventanilla y hiere a la persona, y el cristal se agrieta hasta romperse."
+ "code": 64,
+ "name": "3.22",
+ "sha256": "82a969185f28f3b4edd326d3b74150bf6223db1cd2a7807a7dcc1d607ae0288c",
+ "notes": "Los vehículos ya no se atraviesan: se ceden el paso en los cruces, esperan detrás de un coche parado y, si no frenan a tiempo, chocan. Si te golpean mientras subes o bajas, sales rodando."
 }
